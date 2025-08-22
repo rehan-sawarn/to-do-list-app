@@ -3,7 +3,7 @@ from datetime import datetime
 
 st.set_page_config(page_title="AI To-Do List", page_icon="✅", layout="centered")
 
-st.title("📝 AI-Powered To-Do List")
+st.title("📝 To-Do List")
 st.caption("Your simple and smart task manager")
 
 # Initialize session state
